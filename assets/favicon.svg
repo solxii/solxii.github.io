@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <style>.m{fill:#C1440E}@media (prefers-color-scheme:dark){.m{fill:#E2622F}}</style>
+  <defs>
+    <mask id="xii">
+      <rect width="64" height="64" fill="#fff"/>
+      <path fill="none" stroke="#000" stroke-width="5.5" stroke-linecap="round"
+            d="M14 29L25 43M25 29L14 43M38 29V43M49 29V43"/>
+    </mask>
+  </defs>
+  <path class="m" mask="url(#xii)" d="M0 48A32 32 0 0 1 64 48Z"/>
+</svg>
