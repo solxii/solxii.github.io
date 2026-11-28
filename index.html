@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SOLXII</title>
-  <meta name="description" content="SOLXII makes small, durable tools: free software that does one job well and keeps working for years.">
+  <meta name="description" content="SOLXII makes simple, open software and designs, free from the first line and made to last.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <script src="menu.js"></script>
@@ -12,13 +12,10 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header">
+  <header class="site-header dark">
     <div class="wrap">
       <a class="brand" href="index.html">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/wordmark-dark.svg">
-          <img src="assets/wordmark-light.svg" alt="SOLXII home" width="119" height="32">
-        </picture>
+        <img src="assets/wordmark-dark.svg" alt="SOLXII home" width="104" height="28">
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
         <span class="visually-hidden">Menu</span>
@@ -36,54 +33,97 @@
   </header>
 
   <main id="main">
-    <section class="hero">
+    <section class="hero dark" aria-labelledby="intro">
       <div class="wrap">
-        <p class="label">SOLXII</p>
-        <h1>Small, durable tools.</h1>
-        <p class="lead">Free software that does one job well and keeps working for years. Open hardware comes later.</p>
-        <p class="motto">Parva sed diuturna: small things, but long-lasting.</p>
+        <div class="hero-text">
+          <p class="label">SOLXII</p>
+          <h1 id="intro">Simple, open things, made to last.</h1>
+          <p class="lead">SOLXII makes software and designs that are simple, well scoped and free: free to use, to study, to change and to share, from the very first line.</p>
+          <p class="origin">SOLXII reads “sol twelve”. It is inspired by Sojourner, the small Pathfinder rover that wandered Ares Vallis on Mars in 1997: built for 7 sols, it kept exploring for 83. As with the small rover, our journey is long, and still ahead.</p>
+          <p class="motto">Parva sed diuturna: small things, but long-lasting.</p>
+        </div>
+        <svg class="hero-sun" viewBox="0 0 120 60" aria-hidden="true">
+          <defs>
+            <mask id="hero-xii">
+              <rect width="120" height="60" fill="#fff"/>
+              <path fill="none" stroke="#000" stroke-width="8" stroke-linecap="round" d="M34 24L56 50M56 24L34 50M72 24V50M87 24V50"/>
+            </mask>
+          </defs>
+          <path style="fill: var(--mars)" mask="url(#hero-xii)" d="M0 60A60 60 0 0 1 120 60Z"/>
+        </svg>
       </div>
     </section>
 
     <section class="section" aria-labelledby="mission">
       <div class="wrap">
-        <p class="label">Mission</p>
-        <h2 id="mission">Built to outlast the plan</h2>
-        <p>SOLXII is an open project that makes small tools for everyday problems. Every tool is free software under GPL-3.0-or-later. It respects your privacy, works without an account and leaves you in charge. Open hardware and physical designs will follow, under CERN-OHL-S-2.0.</p>
-        <p>The mission is simple: fewer features, done well, and maintained for a long time.</p>
-        <p>The name reads “sol twelve”. On <span class="sol">SOL 012</span> of the Mars Pathfinder mission, the small Sojourner rover was out exploring Ares Vallis. It was designed to work for 7 sols and kept going until sol 83. That is the idea behind SOLXII and its motto.</p>
-        <dl class="facts">
-          <div><dt>7 sols</dt><dd>Sojourner’s planned mission</dd></div>
-          <div><dt>83 sols</dt><dd>How long it actually worked</dd></div>
-          <div><dt>Sol 12</dt><dd>The day in our name</dd></div>
-        </dl>
+        <div class="heading-row">
+          <div>
+            <p class="label">Mission</p>
+            <h2 id="mission">Small on purpose</h2>
+          </div>
+        </div>
+        <p>Every SOLXII project starts from a clear need and stays focused on it. Small, well-defined projects are easier to build properly, easier to understand and easier to keep alive for years.</p>
+        <p>Small is where we start, not a limit. A project grows when there is a real reason, and only as far as it can still be looked after well.</p>
+        <p>Whatever the size, the same promises apply: free licences, no tracking, no accounts, and you stay in charge. <a href="principles.html">Read our principles</a>.</p>
       </div>
     </section>
 
     <section class="section" aria-labelledby="work">
       <div class="wrap">
-        <p class="label">Work</p>
-        <h2 id="work">Our work so far</h2>
-        <p>Each tool keeps its own name and its own site. More will follow, one at a time.</p>
+        <div class="heading-row">
+          <div>
+            <p class="label">Work</p>
+            <h2 id="work">Our work so far</h2>
+            <p>The SOLXII library. New additions appear here first.</p>
+          </div>
+        </div>
         <div class="grid">
           <article class="card">
-            <p class="label">Windows · GPL-3.0</p>
+            <p class="tags">[ Windows ] [ GPL-3.0 ]</p>
             <h3>Nitor Brightness Control</h3>
             <p>Brightness for every monitor, right in your Windows tray. Tiny, portable, no install.</p>
-            <p class="links">
-              <a href="https://filobus97.github.io/nitor-brightness-control/">Website<span class="visually-hidden"> of Nitor</span></a>
-              <a href="https://github.com/filobus97/nitor-brightness-control">Source code<span class="visually-hidden"> of Nitor</span></a>
-            </p>
+            <p class="more"><a href="https://solxii.github.io/nitor-brightness-control/">Visit Nitor<span class="visually-hidden"> Brightness Control website</span></a></p>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-label="More about SOLXII">
+      <div class="wrap">
+        <div class="link-boxes">
+          <a class="link-box" href="principles.html">
+            <p class="label">Principles</p>
+            <h3>How we build</h3>
+            <p>Seven promises every SOLXII project makes.</p>
+          </a>
+          <a class="link-box" href="support.html">
+            <p class="label">Support us</p>
+            <h3>Help keep the work going</h3>
+            <p>Report, share, contribute or donate.</p>
+          </a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
+  <footer class="site-footer dark">
     <div class="wrap">
-      <p>SOLXII · <span class="motto-inline">Parva sed diuturna</span></p>
-      <p>No cookies, no tracking. <a href="https://github.com/solxii/solxii.github.io">Source</a></p>
+      <div>
+        <img src="assets/wordmark-dark.svg" alt="SOLXII" width="104" height="28">
+        <p class="motto">Parva sed diuturna</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="index.html" aria-current="page">SOLXII</a></li>
+          <li><a href="principles.html">Principles</a></li>
+          <li><a href="support.html">Support us</a></li>
+          <li><a href="https://github.com/solxii">GitHub</a></li>
+        </ul>
+      </nav>
+      <div class="small">
+        <p>No cookies, no tracking.</p>
+        <p><a href="https://github.com/solxii/solxii.github.io">Website source</a></p>
+      </div>
     </div>
   </footer>
 </body>

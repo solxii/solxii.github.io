@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Support us · SOLXII</title>
-  <meta name="description" content="Help keep SOLXII tools free and maintained.">
+  <meta name="description" content="Help keep SOLXII projects free and maintained.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <script src="menu.js"></script>
@@ -12,13 +12,10 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header">
+  <header class="site-header dark">
     <div class="wrap">
       <a class="brand" href="index.html">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/wordmark-dark.svg">
-          <img src="assets/wordmark-light.svg" alt="SOLXII home" width="119" height="32">
-        </picture>
+        <img src="assets/wordmark-dark.svg" alt="SOLXII home" width="104" height="28">
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
         <span class="visually-hidden">Menu</span>
@@ -36,33 +33,63 @@
   </header>
 
   <main id="main">
-    <section class="section">
+    <section class="page-title dark" aria-labelledby="title">
       <div class="wrap">
         <p class="label">Support us</p>
-        <h1>Help keep the tools going</h1>
-        <p class="lead">SOLXII tools are free, and they stay free whether or not you give. Donations never unlock features.</p>
-        <p>If a tool saves you time, a donation helps pay for the hours that go into maintenance, fixes and testing on real hardware.</p>
-        <p><a class="button" href="https://ko-fi.com/pippo97">Support on Ko-fi</a></p>
-        <p class="note">Opens ko-fi.com, an external site with its own privacy policy.</p>
+        <h1 id="title">Help keep the work going</h1>
+        <p class="lead">SOLXII projects are free, and they stay free whether or not you give.</p>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="other">
+    <section class="section" aria-labelledby="help">
       <div class="wrap">
-        <h2 id="other">Other ways to help</h2>
-        <ul>
-          <li>Report a bug or a confusing message in the tool’s repository.</li>
+        <div class="heading-row">
+          <div>
+            <p class="label">Help</p>
+            <h2 id="help">Ways to help</h2>
+          </div>
+        </div>
+        <ul class="plain-list">
+          <li>Report a bug or anything confusing in the project’s repository.</li>
           <li>Suggest a fix to the code or the docs.</li>
-          <li>Tell someone who might need the tool.</li>
+          <li>Tell someone who might find it useful.</li>
         </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="donate">
+      <div class="wrap">
+        <div class="heading-row">
+          <div>
+            <p class="label">Donate</p>
+            <h2 id="donate">Make a donation</h2>
+          </div>
+        </div>
+        <p>If a project saves you time, a donation helps pay for the hours that go into maintenance, fixes and testing. Donations never unlock features.</p>
+        <p><a class="button" href="https://ko-fi.com/pippo97">Donate on Ko-fi</a></p>
+        <p class="note">Opens ko-fi.com, an external site with its own privacy policy.</p>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
+  <footer class="site-footer dark">
     <div class="wrap">
-      <p>SOLXII · <span class="motto-inline">Parva sed diuturna</span></p>
-      <p>No cookies, no tracking. <a href="https://github.com/solxii/solxii.github.io">Source</a></p>
+      <div>
+        <img src="assets/wordmark-dark.svg" alt="SOLXII" width="104" height="28">
+        <p class="motto">Parva sed diuturna</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="index.html">SOLXII</a></li>
+          <li><a href="principles.html">Principles</a></li>
+          <li><a href="support.html" aria-current="page">Support us</a></li>
+          <li><a href="https://github.com/solxii">GitHub</a></li>
+        </ul>
+      </nav>
+      <div class="small">
+        <p>No cookies, no tracking.</p>
+        <p><a href="https://github.com/solxii/solxii.github.io">Website source</a></p>
+      </div>
     </div>
   </footer>
 </body>
