@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Principles · SOLXII</title>
+  <meta name="description" content="The seven principles every SOLXII tool follows.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="menu.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/wordmark-dark.svg">
+          <img src="assets/wordmark-light.svg" alt="SOLXII home" width="119" height="32">
+        </picture>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="visually-hidden">Menu</span>
+        <svg class="icon-open" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <svg class="icon-close" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">SOLXII</a></li>
+          <li><a href="principles.html" aria-current="page">Principles</a></li>
+          <li><a href="support.html">Support us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <div class="wrap">
+        <p class="label">Principles</p>
+        <h1>How SOLXII tools are built</h1>
+        <p class="lead">Seven promises every SOLXII tool makes to the people who use it. When a tool has to break one, its README says which and why.</p>
+        <ol class="principles">
+          <li>
+            <span class="num">01</span>
+            <h2>Small</h2>
+            <p class="promise">One tool, one job, done well.</p>
+            <ul>
+              <li>A feature belongs only if it serves the tool’s core job.</li>
+              <li>One small, portable file where possible. No installer unless the platform needs one.</li>
+              <li>Close to 0% CPU when idle, minimal memory.</li>
+            </ul>
+          </li>
+          <li>
+            <span class="num">02</span>
+            <h2>Long-lasting</h2>
+            <p class="promise">Built to keep working for years, with little maintenance.</p>
+            <ul>
+              <li>Few dependencies, each with a written reason.</li>
+              <li>Settings in plain, documented formats you can read and edit.</li>
+              <li>Old settings keep working after updates.</li>
+              <li>Builds are reproducible from the repository.</li>
+            </ul>
+          </li>
+          <li>
+            <span class="num">03</span>
+            <h2>Private</h2>
+            <p class="promise">Your data stays with you.</p>
+            <ul>
+              <li>No telemetry, analytics or tracking. Ever.</li>
+              <li>No account, sign-in or registration.</li>
+              <li>Every network request a tool can make is listed in its README.</li>
+            </ul>
+          </li>
+          <li>
+            <span class="num">04</span>
+            <h2>You stay in charge</h2>
+            <p class="promise">The tool assists; it never overrides you.</p>
+            <ul>
+              <li>A manual action always wins over automation.</li>
+              <li>Updates are checked, never forced.</li>
+              <li>Every automatic behaviour can be turned off.</li>
+              <li>Removing a tool leaves nothing behind.</li>
+            </ul>
+          </li>
+          <li>
+            <span class="num">05</span>
+            <h2>Honest</h2>
+            <p class="promise">We say what a tool does, and what it doesn’t.</p>
+            <ul>
+              <li>Limits, known bugs and unsupported setups are documented.</li>
+              <li>No dark patterns: no nagging, no fake urgency.</li>
+              <li>Donations are optional and never unlock features.</li>
+              <li>Mistakes are admitted and fixed in the open.</li>
+            </ul>
+          </li>
+          <li>
+            <span class="num">06</span>
+            <h2>For everyone</h2>
+            <p class="promise">Usable by anyone, on the hardware they already have.</p>
+            <ul>
+              <li>Keyboard navigation, screen reader labels, good contrast.</li>
+              <li>Runs well on old and low-end machines.</li>
+              <li>Plain language in the interface and the docs.</li>
+            </ul>
+          </li>
+          <li>
+            <span class="num">07</span>
+            <h2>Open</h2>
+            <p class="promise">Anyone can read, change and share the work.</p>
+            <ul>
+              <li>Software under GPL-3.0-or-later; hardware under CERN-OHL-S-2.0.</li>
+              <li>Source, issues and decisions are public.</li>
+              <li>Contributions are welcome and reviewed with respect.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>SOLXII · <span class="motto-inline">Parva sed diuturna</span></p>
+      <p>No cookies, no tracking. <a href="https://github.com/solxii/solxii.github.io">Source</a></p>
+    </div>
+  </footer>
+</body>
+</html>
