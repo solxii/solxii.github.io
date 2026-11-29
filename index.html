@@ -12,10 +12,13 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header dark">
+  <header class="site-header">
     <div class="wrap">
       <a class="brand" href="index.html">
-        <img src="assets/wordmark-dark.svg" alt="SOLXII home" width="104" height="28">
+        <picture>
+          <source srcset="assets/wordmark-dark.svg" media="(prefers-color-scheme: dark)">
+          <img src="assets/wordmark-light.svg" alt="SOLXII home" width="104" height="28">
+        </picture>
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
         <span class="visually-hidden">Menu</span>
@@ -33,7 +36,7 @@
   </header>
 
   <main id="main">
-    <section class="hero dark" aria-labelledby="intro">
+    <section class="hero" aria-labelledby="intro">
       <div class="wrap">
         <div class="hero-text">
           <p class="label">SOLXII</p>
@@ -74,7 +77,7 @@
           <div>
             <p class="label">Work</p>
             <h2 id="work">Our work so far</h2>
-            <p>The SOLXII library. New additions appear here first.</p>
+            <p>The SOLXII library. Check here for the latest releases.</p>
           </div>
         </div>
         <div class="grid">
@@ -106,10 +109,13 @@
     </section>
   </main>
 
-  <footer class="site-footer dark">
+  <footer class="site-footer">
     <div class="wrap">
       <div>
-        <img src="assets/wordmark-dark.svg" alt="SOLXII" width="104" height="28">
+        <picture>
+          <source srcset="assets/wordmark-dark.svg" media="(prefers-color-scheme: dark)">
+          <img src="assets/wordmark-light.svg" alt="SOLXII" width="104" height="28">
+        </picture>
         <p class="motto">Parva sed diuturna</p>
       </div>
       <nav aria-label="Footer">

@@ -12,10 +12,13 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header dark">
+  <header class="site-header">
     <div class="wrap">
       <a class="brand" href="index.html">
-        <img src="assets/wordmark-dark.svg" alt="SOLXII home" width="104" height="28">
+        <picture>
+          <source srcset="assets/wordmark-dark.svg" media="(prefers-color-scheme: dark)">
+          <img src="assets/wordmark-light.svg" alt="SOLXII home" width="104" height="28">
+        </picture>
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
         <span class="visually-hidden">Menu</span>
@@ -33,7 +36,7 @@
   </header>
 
   <main id="main">
-    <section class="page-title dark" aria-labelledby="title">
+    <section class="page-title" aria-labelledby="title">
       <div class="wrap">
         <p class="label">Support us</p>
         <h1 id="title">Help keep the work going</h1>
@@ -66,16 +69,19 @@
           </div>
         </div>
         <p>If a project saves you time, a donation helps pay for the hours that go into maintenance, fixes and testing. Donations never unlock features.</p>
-        <p><a class="button" href="https://ko-fi.com/pippo97">Donate on Ko-fi</a></p>
+        <p><a class="kofi" href="https://ko-fi.com/pippo97"><img src="assets/kofi-button.svg" alt="Support me on Ko-fi" width="223" height="30"></a></p>
         <p class="note">Opens ko-fi.com, an external site with its own privacy policy.</p>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer dark">
+  <footer class="site-footer">
     <div class="wrap">
       <div>
-        <img src="assets/wordmark-dark.svg" alt="SOLXII" width="104" height="28">
+        <picture>
+          <source srcset="assets/wordmark-dark.svg" media="(prefers-color-scheme: dark)">
+          <img src="assets/wordmark-light.svg" alt="SOLXII" width="104" height="28">
+        </picture>
         <p class="motto">Parva sed diuturna</p>
       </div>
       <nav aria-label="Footer">
